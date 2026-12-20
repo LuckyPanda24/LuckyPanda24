@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm LuckyPanda24 🏔️
 
-<!--
-**LuckyPanda24/LuckyPanda24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · Exploring functional programming
 
-Here are some ideas to get you started:
+> Good morning, I'm a DevOps engineer. Writes Swift & iOS. Enjoys philosophy. 🙌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `SQL & PostgreSQL` · `Julia` · `Swift` · `TypeScript` · `Python & FastAPI` · `Python`
+
+### Away from the keyboard
+
+- Enjoys drones and vinyl records
+- A firm believer in good documentation
+
+### About me
+
+- 🔭 Currently building a Rust rewrite of something
+- 🗣️ Learning Finnish
